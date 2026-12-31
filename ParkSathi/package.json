@@ -1,0 +1,35 @@
+{
+  "name": "parksathi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.mjs",
+    "dev": "next dev",
+    "start": "next start -H 127.0.0.1",
+    "build": "next build --webpack",
+    "lint": "eslint app",
+    "seed": "node setup.mjs",
+    "reset": "node setup.mjs --reset --demo"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "iron-session": "^9.1.1",
+    "lucide-react": "^1.98.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "playwright": "^1.66.1",
+    "typescript": "^6.0.3"
+  }
+}
